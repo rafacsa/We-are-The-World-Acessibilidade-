@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>We Are the World — Contra a Fome na África</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header>
+        <h1>We Are the World — EUA contra a Fome na África</h1>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="#visao">Visão Geral</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#impacto">Impacto</a></li>
+                <li><a href="#ajudar">Como Ajudar</a></li>
+            </ul>
+        </nav>
+        <div class="acessibilidade">
+            <label>
+                <input type="checkbox" id="alto-contraste" /> Alto contraste
+            </label>
+            <button id="diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+            <button id="aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section id="visao">
+            <h2>Visão Geral</h2>
+            <p>
+                "We Are the World" foi um projeto beneficente realizado por artistas dos Estados Unidos para arrecadar fundos e conscientizar sobre a fome na África, unindo música e solidariedade.
+            </p>
+        </section>
+
+        <section id="historia">
+            <h2>História</h2>
+            <p>
+                A canção foi gravada em 1985, reunindo grandes nomes da música mundial. O lucro foi destinado a programas humanitários, mostrando o poder da arte para promover mudanças sociais.
+            </p>
+            <figure>
+                <img src="https://musicnonstop.uol.com.br/wp-content/uploads/2024/01/We-Are-The-World-1024x576.webp" alt="Capa do single We Are the World" />
+                <figcaption>Capa do single oficial</figcaption>
+            </figure>
+        </section>
+
+        <section id="impacto">
+            <h2>Impacto</h2>
+            <p>
+                A iniciativa arrecadou milhões de dólares para programas de combate à fome, além de inspirar outras campanhas de caridade em todo o mundo.
+            </p>
+<section id="impacto">
+    <h2>Impacto</h2>
+    <p>
+        A iniciativa arrecadou milhões de dólares para programas de combate à fome, além de inspirar outras campanhas de caridade em todo o mundo.
+    </p>
+    
+    <a href="https://youtu.be/s3wNuru4U0I?si=8-XtrWiCwi3aGVZg" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Assistir ao vídeo oficial de We Are the World no YouTube">
+        <img src="https://rollingstone.com.br/media/uploads/we_are_thw_world_-_divulgacao.jpg" 
+             alt="Miniatura do vídeo oficial We Are the World" 
+             style="max-width:100%; height:auto;">
+        <p>🎥 Clique para assistir no YouTube (abre em nova aba)</p>
+    </a>
+</section>
+
+            <h2>Como Ajudar</h2>
+            <form id="form-ajuda">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" />
+
+                <label for="email">E-mail (opcional):</label>
+                <input type="email" id="email" name="email" />
+
+                <label for="tipo-ajuda">Como deseja ajudar?</label>
+                <select id="tipo-ajuda" name="tipo-ajuda">
+                    <option value="doacao">Doação</option>
+                    <option value="voluntariado">Voluntariado</option>
+                    <option value="divulgacao">Divulgação</option>
+                </select>
+
+                <button type="submit">Enviar</button>
+                <div id="mensagem-retorno" aria-live="polite"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Site educativo com foco em acessibilidade e inclusão digital.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
